@@ -46,3 +46,12 @@ Answer the questions depending on your OS:
 * **2) Debug Info**
 * 3) Optimize
 * 4) Quit
+
+* Would you like to install ROOT 6 instead of ROOT 5?
+* Choosing 'Yes' will build ROOT 6 for testing purposes
+* The default option is 'No' which builds the well tested ROOT 5 package.
+* 1) Yes
+* **2) No** (Currently testing it)
+* 3) Quit
+
+
