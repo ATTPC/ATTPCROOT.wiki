@@ -1,1 +1,1 @@
-In order to use the framework three packages are needed: FairSoft, FairRoot and ATTPCROOT.
+In order to use this framework three packages are needed: FairSoft, FairRoot and ATTPCROOT.
