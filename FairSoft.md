@@ -39,3 +39,10 @@ Answer the questions depending on your OS:
 * 4) Portland Compiler
 * **5) Clang (Mac OSX)**
 * 6) Quit
+
+* Do you want to compile the external packages with or without debug
+* information or with optimization?
+* 1) No Debug Info
+* **2) Debug Info**
+* 3) Optimize
+* 4) Quit
