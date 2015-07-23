@@ -2,27 +2,27 @@ FairSoft is a software package that includes the external software to compile an
 
 There are several libraries needed to install FairSoft (detailed explanation in DEPENDENCIES txt file on FairSoft repository). In summary:
 
-* - MacOS: 
+ - MacOS: 
 
-*    Mac OS X 10.8 and earlier
+   Mac OS X 10.8 and earlier
 
-*     Xcode developer package (for make, g++, gcc, ld, libX11, etc.)
-*     X11User (for the X11 server)
-*     gfortran 
+     Xcode developer package (for make, g++, gcc, ld, libX11, etc.)
+     X11User (for the X11 server)
+     gfortran 
 
-*    Mac OS X 10.9 (Mavericks) only
+    Mac OS X 10.9 (Mavericks) only
 
-*     Xcode from AppStore (after installing, run "sudo xcode-select --install" from a Terminal)
-*     XQuartz version 2.7.5 and later
-*     gfortran version 4.9 only
+     Xcode from AppStore (after installing, run "sudo xcode-select --install" from a Terminal)
+     XQuartz version 2.7.5 and later
+     gfortran version 4.9 only
 
-*    Note: It will be mandatory to install dpkg library through macports (Install macports and then sudo port install dpkg).
+    Note: It will be mandatory to install dpkg library through macports (Install macports and then sudo port install dpkg).
 
-* - Linux: Refer to this link depending on your OS https://github.com/FairRootGroup/FairSoft/blob/master/DEPENDENCIES 
+ - Linux: Refer to this link depending on your OS https://github.com/FairRootGroup/FairSoft/blob/master/DEPENDENCIES 
 
 
 
-* After installing these packages one has to create a folder in the home directory and pull FairSoft from github:
+ After installing these packages one has to create a folder in the home directory and pull FairSoft from github:
 * - cd ~
 * - mkdir fair_install (for example)
 * - git clone https://github.com/FairRootGroup/FairSoft fairsoft_mar15 (It is recommended to check for updates)
