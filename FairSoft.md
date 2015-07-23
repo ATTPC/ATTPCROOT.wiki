@@ -1,0 +1,16 @@
+FairSoft is a software package that includes the external software to compile and run FairRoot and FairSoft. The package can be installed through git either in any Linux distro (succesfully tested in Fedora/Red Hat, Scientific Linux, Ubuntu/Debian and MacOs Yosemite and Mavericks. In order to avoid permission problems, it is better to install it in any folder below the home directory. Here is the link to the github account of FairSoft: https://github.com/FairRootGroup/FairSoft and a link the official webpage and forums: https://fairroot.gsi.de.
+
+There are several libraries needed to install FairSoft (detailed explanation in DEPENDENCIES txt file on FairSoft repository). In summary:
+
+- MacOS: 
+   Mac OS X 10.8 and earlier
+
+    Xcode developer package (for make, g++, gcc, ld, libX11, etc.)
+    X11User (for the X11 server)
+    gfortran 
+
+   Mac OS X 10.9 (Mavericks) only
+
+    Xcode from AppStore (after installing, run "sudo xcode-select --install" from a Terminal)
+    XQuartz version 2.7.5 and later
+    gfortran version 4.9 only 
