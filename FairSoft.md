@@ -16,4 +16,7 @@ There are several libraries needed to install FairSoft (detailed explanation in 
     XQuartz version 2.7.5 and later
     gfortran version 4.9 only
 
+   Note: It will be mandatory to install dpkg library through macports (Install macports and then sudo port install dpkg).
+
 - Linux: Refer to this link depending on your OS https://github.com/FairRootGroup/FairSoft/blob/master/DEPENDENCIES 
+
