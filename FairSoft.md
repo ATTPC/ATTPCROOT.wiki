@@ -3,6 +3,7 @@ FairSoft is a software package that includes the external software to compile an
 There are several libraries needed to install FairSoft (detailed explanation in DEPENDENCIES txt file on FairSoft repository). In summary:
 
 - MacOS: 
+
    Mac OS X 10.8 and earlier
 
     Xcode developer package (for make, g++, gcc, ld, libX11, etc.)
@@ -13,4 +14,6 @@ There are several libraries needed to install FairSoft (detailed explanation in 
 
     Xcode from AppStore (after installing, run "sudo xcode-select --install" from a Terminal)
     XQuartz version 2.7.5 and later
-    gfortran version 4.9 only 
+    gfortran version 4.9 only
+
+- Linux: Refer to this link depending on your OS https://github.com/FairRootGroup/FairSoft/blob/master/DEPENDENCIES 
