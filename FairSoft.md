@@ -23,9 +23,9 @@ There are several libraries needed to install FairSoft (detailed explanation in 
 
 
 After installing these packages one has to create a folder in the home directory and pull FairSoft from github:
-cd ~
-mkdir fair_install (for example)
-git clone https://github.com/FairRootGroup/FairSoft fairsoft_mar15 (It is recommended to check for updates)
-(Optional: check for new patches and tags with git tag)
-git checkout -b jul15p1 jul15p1
-./configure.sh
+- cd ~
+- mkdir fair_install (for example)
+- git clone https://github.com/FairRootGroup/FairSoft fairsoft_mar15 (It is recommended to check for updates)
+- (Optional: check for new patches and tags with git tag)
+- git checkout -b jul15p1 jul15p1
+- ./configure.sh
