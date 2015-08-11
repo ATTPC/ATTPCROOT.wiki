@@ -7,4 +7,4 @@
    - [[Install packages|How-to-install-packages]]
        - [[FairSoft]]
 - General
-   
+   - [Simulation Information](Structure of the debugging mode)
