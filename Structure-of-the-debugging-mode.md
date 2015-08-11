@@ -1,4 +1,5 @@
 Run 0 start.
+
 -I- FairIonGenerator: Generating 1 with mass 37.2155 ions of type FairIon1 (PDG code 1000180400)
     Momentum (0, 0, 3.663) Gev from vertex (0, 0, -20) cm
  Random Energy ATTPCIonGenerator : 50.5886
