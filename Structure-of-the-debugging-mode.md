@@ -156,17 +156,32 @@ Run 0 start.
 [INFO   ] ATTPC: Position of the first hit
 
 [INFO   ] ATTPC: Position of the first hit
+
 [INFO   ]  Mass of the Tracked particle : 0.938272
+
  Total energy of the current track (gAVTP) : -36274.5
+
 [INFO   ]  Total energy of the current track (gMC) : 11.925
+
 [INFO   ] ATTPC: Position of the first hit
+
 [INFO   ] ATTPC: Position of the first hit
+
 [INFO   ]  Mass of the Tracked particle : 37.2155
+
  Total energy of the current track (gAVTP) : 117.371
+
 [INFO   ]  Total energy of the current track (gMC) : 126.553
+
 [INFO   ] ATTPC: Position of the first hit
+
 [INFO   ] ATTPC: Position of the first hit
+
 [INFO   ]  Mass of the Tracked particle : 37.2155
+
  Total energy of the current track (gAVTP) : 179.85
+
 [INFO   ]  Total energy of the current track (gMC) : 189.032
+
 ***
+
