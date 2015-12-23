@@ -9,7 +9,11 @@
        - [[FairRoot]]
        - [[ATTPCROOT]]
    - [[Basic use of ATTPCROOT]]
-       - [[Unpacker]]
+       - [[Preparing the detector geometry]]
+       - [[Unpacking the data]]
+       - [[Data analysis]]
+       - [[Simulation]]
+        
 
-- General
+- Useful information
    - [Simulation Information](Structure of the debugging mode)
