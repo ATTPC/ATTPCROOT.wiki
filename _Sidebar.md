@@ -7,6 +7,7 @@
    - [[Install packages|How-to-install-packages]]
        - [[FairSoft]]
        - [[FairRoot]]
+       - [[ATTPCROOT]]
 
 - General
    - [Simulation Information](Structure of the debugging mode)
