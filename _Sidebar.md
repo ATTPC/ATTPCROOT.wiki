@@ -6,5 +6,7 @@
    - [Add new classes](How-to-add-new-classes)
    - [[Install packages|How-to-install-packages]]
        - [[FairSoft]]
+       - [[FairRoot]]
+
 - General
    - [Simulation Information](Structure of the debugging mode)
