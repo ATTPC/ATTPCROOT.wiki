@@ -33,12 +33,12 @@ There are several libraries needed to install FairSoft (detailed explanation in 
 * Answer the questions depending on your OS:
 
 Which compiler you want to use to compile the external packages?
-**1) GCC (Linux, and older versions of Mac OSX)**
-2) Intel Compiler (Linux)
-* * 3) CC (Solaris)
-* * 4) Portland Compiler
-* * **5) Clang (Mac OSX)**
-* * 6) Quit
+* **1) GCC (Linux, and older versions of Mac OSX)**
+* 2) Intel Compiler (Linux)
+* 3) CC (Solaris)
+* 4) Portland Compiler
+* **5) Clang (Mac OSX)**
+* 6) Quit
 
 * * Do you want to compile the external packages with or without debug
 * * information or with optimization?
