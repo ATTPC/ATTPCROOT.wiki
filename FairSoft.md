@@ -15,8 +15,10 @@ There are several libraries needed to install FairSoft (detailed explanation in 
      Xcode from AppStore (after installing, run "sudo xcode-select --install" from a Terminal)
      XQuartz version 2.7.5 and later
      gfortran version 4.9 only
+      Note: It will be mandatory to install dpkg library through macports or brew (Install macports and then sudo port install dpkg). The procedure using brew is explained in the next section.
 
    Mac OS X 10.11
+
      In El Capitan other packages are needed. The easiest way is to install them with brew:
      
      ruby -e "$(curl -fsSL https://raw.githubusercontent.com/Homebrew/install/master/install)"
@@ -33,7 +35,7 @@ There are several libraries needed to install FairSoft (detailed explanation in 
 
      Then, reboot computer.
 
-    Note: It will be mandatory to install dpkg library through macports (Install macports and then sudo port install dpkg).
+
 
  - Linux: Refer to this link depending on your OS https://github.com/FairRootGroup/FairSoft/blob/master/DEPENDENCIES 
 
