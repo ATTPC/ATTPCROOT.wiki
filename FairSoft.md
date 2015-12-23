@@ -116,7 +116,7 @@ The default option is 'No' which builds the well tested ROOT 5 package.
 
 7.- Is /home/ayyadlim/fair_install/FairSoftInst_test the correct path?
 * 1) No
-*** 2) Yes**
+* ** 2) Yes**
 * 3) Quit
 
 I got an error since libcurl was not installed (In Fedora **sudo yum -y install curl-devel**)
