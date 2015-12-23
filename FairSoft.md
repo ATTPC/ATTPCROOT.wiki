@@ -10,11 +10,16 @@ There are several libraries needed to install FairSoft (detailed explanation in 
      X11User (for the X11 server)
      gfortran 
 
-    Mac OS X 10.9 (Mavericks) only
+    Mac OS X 10.9 (Mavericks) and 10.10 (Yosemite)
 
      Xcode from AppStore (after installing, run "sudo xcode-select --install" from a Terminal)
      XQuartz version 2.7.5 and later
      gfortran version 4.9 only
+
+   Mac OS X 10.11
+     In El Capitan other packages are needed. The easiest way is to install them with brew:
+     ruby -e "$(curl -fsSL https://raw.githubusercontent.com/Homebrew/install/master/install)"
+
 
     Note: It will be mandatory to install dpkg library through macports (Install macports and then sudo port install dpkg).
 
