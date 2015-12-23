@@ -56,8 +56,7 @@ There are several libraries needed to install FairSoft (detailed explanation in 
       automake autoconf libtool
 
 
-
- After installing these packages one has to create a folder in the home directory and pull FairSoft from github:
+After installing these packages one has to create a folder in the home directory and pull FairSoft from github:
 * - cd ~
 * - mkdir fair_install (for example)
 * - git clone https://github.com/FairRootGroup/FairSoft fairsoft_mar15 (It is recommended to check for updates)
