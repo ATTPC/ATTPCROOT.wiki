@@ -18,8 +18,20 @@ There are several libraries needed to install FairSoft (detailed explanation in 
 
    Mac OS X 10.11
      In El Capitan other packages are needed. The easiest way is to install them with brew:
+     
      ruby -e "$(curl -fsSL https://raw.githubusercontent.com/Homebrew/install/master/install)"
 
+     Then:
+
+     brew install gcc cmake autoconf automake libtool openssl pkg-config
+
+     ln -s /usr/local/opt/openssl/include/openssl /usr/include
+
+     El Capitan OS includes a System Integrity protection that prevents users to write in the /usr folder. If you have problems with this feature to install the packages, disable it rebooting the computer pressind CMD+R and open a terminal to type:
+
+     csrutil disable
+
+     Then, reboot computer.
 
     Note: It will be mandatory to install dpkg library through macports (Install macports and then sudo port install dpkg).
 
