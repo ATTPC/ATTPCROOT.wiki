@@ -120,7 +120,10 @@ The default option is 'No' which builds the well tested ROOT 5 package.
 
 I got an error since libcurl was not installed (In Fedora **sudo yum -y install curl-devel**)
 
-Then, the installations starts downloading and installing every package.
+Then, the installations starts downloading and installing every package. Once this is done one has to export the SIMPATH variable:
+
+* export SIMPATH=~/fair_install/FairSoftInst_test
+
 
 
 
