@@ -1,7 +1,7 @@
 The installation of the ATTPCROOT framework is rather straightforward. Currently, ATTPCROOT only supports ROOT6 so be sure you install it when installing FairSoft:
 
 * cd ~/fair_install
-* git clone -b develop_ROOT6_OMP https://github.com/ATTPC/ATTPCROOT.git (The name of the branch develop_ROOT6_OMP may change in the future)
+* git clone -b develop https://github.com/ATTPC/ATTPCROOTv2.git
 * cd ATTPCROOT
 * mkdir build
 * cd build
