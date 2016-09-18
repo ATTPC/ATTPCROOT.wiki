@@ -1,4 +1,4 @@
-We are introducing support for the Point Clouds Library (PCL - http://pointclouds.org/) in ATTPCROOTv2. Several additional packages will be needed in order to compile and run this new version. The needed libraries are:
+We are introducing support for the Point Clouds Library (PCL - http://pointclouds.org/) in ATTPCROOTv2. Several additional packages will be needed in order to compile and run this new version. I am preparing a script to make the installation automatic. Meanwhile, the needed libraries are:
 
 * VTK (http://www.vtk.org/Wiki/VTK/Configure_and_Build) with QT:
 
@@ -42,3 +42,23 @@ We are introducing support for the Point Clouds Library (PCL - http://pointcloud
   Unpack it and create build folder inside flann folder. Go to the build folder and cmake ../ and then make and make  
 
 install.
+
+* Eigen3 (mplate library for linear algebra: matrices, vectors, numerical solvers, and related algorithms)
+  
+  http://eigen.tuxfamily.org/index.php?title=Main_Page Exactly same procedure as Flann.
+
+* PCL ()
+ 
+  Download source code from https://github.com/PointCloudLibrary/pcl/releases
+
+  tar xvfj pcl-pcl-1.7.2.tar.gz
+
+  cd pcl-pcl-1.7.2 && mkdir build && cd build
+
+  cmake .. (or ccmake ..)  (Note: Support for visulization must be enabled here though not mandatory)
+
+  cmake -DCMAKE_BUILD_TYPE=Release ..
+
+  make -j2
+
+  sudo make -j2 install
