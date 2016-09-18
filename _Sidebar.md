@@ -8,6 +8,7 @@
        - [[FairSoft]]
        - [[FairRoot]]
        - [[ATTPCROOT]]
+       - [[New! VTK - Point Cloud Library]]
    - [[Basic use of ATTPCROOT]]
        - [[Preparing the detector geometry]]
        - [[Unpacking the data]]
