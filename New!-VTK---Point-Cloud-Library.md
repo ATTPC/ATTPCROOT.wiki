@@ -24,4 +24,21 @@ We are introducing support for the Point Clouds Library (PCL - http://pointcloud
 
    cd VTK
 
-    
+   mkdir build
+
+   cmake -DQT_QMAKE_EXECUTABLE:PATH=/path/to/qt-4.8.6-build/qt-everywhere-opensource-src-4.8.6/bin/qmake \
+      -DVTK_Group_Qt:BOOL=ON \
+      -DBUILD_SHARED_LIBRARIES:BOOL=ON \
+      /path/to/VTK
+
+    make -j<# of cores>
+
+     sudo make install
+
+* Flann library (Fast Library for Approximate Nearest Neighbors)
+
+  Download the tar from http://www.cs.ubc.ca/research/flann/
+  
+  Unpack it and create build folder inside flann folder. Go to the build folder and cmake ../ and then make and make  
+
+install.
