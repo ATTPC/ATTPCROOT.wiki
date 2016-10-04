@@ -57,6 +57,8 @@ install.
 
   cmake .. (or ccmake ..)  (Note: Support for visulization must be enabled here though not mandatory)
 
+  IMPORTANT: PCL MUST be link with the dynamic version of FLANN (libflann_cpp.so). The easiest way is to delete the   static libraries if they are not needed (libflann_cpp_s.a). This is similiar to the OpenCV implementation of FLANN.
+
   cmake -DCMAKE_BUILD_TYPE=Release ..
 
   make -j2
