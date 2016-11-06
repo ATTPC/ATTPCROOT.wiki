@@ -64,3 +64,4 @@ install.
   sudo make -j2 install
 
   IMPORTANT: PCL MUST be link with the dynamic version of FLANN (libflann_cpp.so). The easiest way is to delete the   static libraries if they are not needed (libflann_cpp_s.a). This is similiar to the OpenCV implementation of FLANN.
+   In addition, boost libraries are needed to compile pcl. With a previous installation of ATTCROOT we just run the config.sh script on the build folder. For a fresh installation, one can run the same script on the FairRoot installation folder or install boost manually (with yum, apt-get, dnf, brew...). For the latter, just try to chose the latest version and be cautious which boost library will the ATTPCROOT cmake will find (it is always better to use the same version to compile PCL and ATTCROOT).
