@@ -1,4 +1,7 @@
-We are introducing support for the Point Clouds Library (PCL - http://pointclouds.org/) in ATTPCROOTv2. Several additional packages will be needed in order to compile and run this new version. I am preparing a script to make the installation automatic. Meanwhile, the needed libraries are:
+We are introducing support for the Point Clouds Library (PCL - http://pointclouds.org/) in ATTPCROOTv2. Several additional packages will be needed in order to compile and run this new version. The ATTPCROOTv2 folder contains a 
+script folder which can be used to download and build each package from the source. The minimal installat consists of flann, eigen and pcl. The full installation (with visualization) requires also Qt4/5 and VTK. I recommend to follow the minimal install. For that follow the instructions below, except for PLC. I recommend to install ccmake (cmake curses interface) to disable the optional libraries. To install ccmake you can do sudo apt-get install ccmake or sudo dnf install ccmake. Once you install flann and eigen following the instructions below just proceed with manually and instead of typing the cmake command from the build folder, just type ccmake. You will see something like this: 
+
+:
 
 * VTK (http://www.vtk.org/Wiki/VTK/Configure_and_Build) with QT:
 
