@@ -34,6 +34,14 @@ For the full install, just follow the instructions below:
       -DBUILD_SHARED_LIBRARIES:BOOL=ON \
       /path/to/VTK
 
+   (WithQT5 cd /path/to/VTK-Release-qt5.2.1-build
+     cmake -DVTK_QT_VERSION:STRING=5 \
+     -DQT_QMAKE_EXECUTABLE:PATH=/path/to/qt5.2.1-install/5.2.1/gcc_64/bin/qmake \
+     -DVTK_Group_Qt:BOOL=ON \
+     -DCMAKE_PREFIX_PATH:PATH=/path/to/qt.5.2.1-install/5.2.1/gcc_64/lib/cmake  \
+     -DBUILD_SHARED_LIBS:BOOL=ON
+     /path/to/VTK)
+
     make -j<# of cores>
 
      sudo make install
